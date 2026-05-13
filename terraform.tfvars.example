@@ -1,0 +1,36 @@
+# AWS Configuration
+aws_region        = "us-east-1"
+availability_zone = "us-east-1a"
+
+# Network Configuration
+vpc_id    = "vpc-xxxxxxxxxxxxxxxxx"
+subnet_id = "subnet-xxxxxxxxxxxxxxxxx"
+
+# EC2 Configuration
+key_name      = "your-key-pair-name"
+instance_type = "t3.medium"
+
+# Vault Configuration
+vault_version = "1.15.6+ent"
+vault_license = "your-vault-enterprise-license-key-here"
+
+# Storage Configuration
+vault_data_volume_size = 100
+
+# Security Configuration
+allowed_cidr_blocks     = ["0.0.0.0/0"]  # Restrict this in production!
+allowed_ssh_cidr_blocks = ["0.0.0.0/0"]  # Restrict this in production!
+
+# Features
+associate_public_ip = true
+enable_auto_unseal  = true
+
+# Resource Naming
+prefix = "vault"
+
+# Tags
+tags = {
+  Environment = "production"
+  ManagedBy   = "terraform"
+  Project     = "vault-enterprise"
+}
